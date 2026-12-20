@@ -27,7 +27,7 @@ for (const l of linhas) {
 }
 
 // Sem mouse (celular): uma "linha de leitura" desce da base da prévia até o pé da tela conforme a lista rola.
-// O projeto ativo é o último que essa linha já alcançou. Assim todos os 12 passam pela prévia, inclusive os
+// O projeto ativo é o último que essa linha já alcançou. Assim todos passam pela prévia, inclusive os
 // últimos, que nunca chegam a encostar na prévia porque a lista acaba antes.
 const semMouse = matchMedia('(hover: none)');
 const caixaLista = document.querySelector('.lista');

@@ -13,6 +13,10 @@ export const PROJETOS = [
     'Engolido pelo grande peixe, Jonas precisa sobreviver três dias dentro de um mundo vivo. Explore, colete, construa e enfrente o que se move no escuro.'),
   p('farm-defense-saga', 'jogos', 'Farm Defense Saga', 'https://criativelucas.github.io/farm-defense-saga/',
     'Você é o lavrador e a árvore está sob ataque. Ódio, Inveja e Discórdia vêm em ondas: proteja o jardim e não deixe nenhum passar.'),
+  p('animal-rumble', 'jogos', 'Animal Rumble', 'https://criativelucas.github.io/animal-rumble/',
+    'Um jogo de tabuleiro em 3D com animais: quatro mapas, passeios de carrinho, tirolesa e tartaruga, cartas para colecionar e a caça à Lupa Dourada.'),
+  p('terra-brasilis', 'jogos', 'Terra Brasilis', 'https://criativelucas.github.io/terra-brasilis/',
+    'Estratégia em pixel art: unifique os 27 estados do Brasil ao lado de líderes históricos. Tem campanhas, partida a dois e desafio do dia.'),
 
   p('medrado', 'sites', 'Medrado de Mello', 'https://medrado-de-mello.vercel.app',
     'Site de um escritório de advocacia em Manaus. Apresenta os sócios, as áreas de atuação e deixa a conversa com um advogado a um toque de distância.'),
@@ -22,6 +26,10 @@ export const PROJETOS = [
     'Site de uma clínica de reposição hormonal, ginecologia e urologia em Manaus. Apresenta os médicos, explica cada especialidade e leva ao agendamento pelo WhatsApp.'),
   p('efraim', 'sites', 'Efraim Gomes Fotografia', 'https://site-efraim.vercel.app',
     'Site de um fotógrafo de ensaios gestante, newborn e família. As fotos ocupam a tela inteira e contam a história antes de qualquer texto.'),
+  p('velix3d', 'sites', 'Velix 3D', 'https://velix3d.vercel.app',
+    'Site de uma loja de impressão 3D em Manaus: catálogo de presentes e peças personalizadas, de chaveiros com nome a enfeites de Natal, com envio para todo o Brasil.'),
+  p('santa-edwiges', 'sites', 'Santa Edwiges Diagnósticos', 'https://santa-edwiges-diagnosticos.vercel.app',
+    'Site de um laboratório de exames na Cidade Nova, em Manaus. Exames, preparo, convênios e resultados num lugar só, com agendamento pelo WhatsApp.'),
 
   p('faith-steps', 'apps', 'Faith Steps', 'https://criativelucas.github.io/faith-steps/',
     'Hábitos cristãos com cara de jogo. Seu personagem cresce a cada passo de fé que você dá no dia.'),
