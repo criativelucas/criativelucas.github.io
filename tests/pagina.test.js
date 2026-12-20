@@ -25,3 +25,6 @@ test('o CSS publicado funciona em iPhones antigos (sem sintaxe nova de @media)',
   const { default: config } = await import('../vite.config.js');
   assert.ok([].concat(config.build.cssTarget).some(t => /^safari1[0-4]$/.test(t)), 'build.cssTarget precisa mirar um Safari antigo');
 });
+test('topo e rodapé levam ao fichário 3D', () => {
+  assert.equal(html.match(/href="https:\/\/criativelucas\.github\.io\/arquivo\/"/g)?.length, 2);
+});

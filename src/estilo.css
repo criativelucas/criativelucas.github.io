@@ -32,7 +32,7 @@ main, .rodape { position: relative; z-index: 1; }
   padding: 1.1rem var(--margem); mix-blend-mode: difference;
 }
 .topo nav { display: flex; gap: clamp(.9rem, 2.4vw, 2.2rem); }
-.topo a { position: relative; padding: .3rem 0; }
+.topo a { position: relative; padding: .3rem 0; white-space: nowrap; }
 .topo a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .3s; }
 .topo a:hover::after { transform: scaleX(1); transform-origin: left; }
 
@@ -188,6 +188,8 @@ html.com-gl .ficha { opacity: 0 !important; }   /* com 3D ligado, quem desenha a
   .contato { grid-template-columns: minmax(0, 1fr); }
   .pe { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
   .topo nav a:first-child { display: none; }
+  .topo nav { gap: .9rem; }
+  .so-largo { display: none; }
   .chamada { font-size: 12.2vw; }
   .apoio { padding: 1rem; }
   .qr { width: 120px; height: 120px; }
@@ -195,6 +197,11 @@ html.com-gl .ficha { opacity: 0 !important; }   /* com 3D ligado, quem desenha a
 }
 
 /* Celulares baixos (iPhone SE e parecidos): a prévia encolhe para sobrar lista na tela */
+@media (max-width: 380px) {
+  .topo.mono { font-size: .6rem; letter-spacing: .04em; }
+  .topo nav { gap: .65rem; }
+}
+
 @media (max-width: 820px) and (max-height: 700px) {
   .previa { padding-top: 3.2rem; padding-bottom: .6rem; }
   .moldura { aspect-ratio: 2.2 / 1; }
