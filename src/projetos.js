@@ -31,6 +31,8 @@ export const PROJETOS = [
   p('santa-edwiges', 'sites', 'Santa Edwiges Diagnósticos', 'https://santa-edwiges-diagnosticos.vercel.app',
     'Site de um laboratório de exames na Cidade Nova, em Manaus. Exames, preparo, convênios e resultados num lugar só, com agendamento pelo WhatsApp.'),
 
+  p('colisor', 'apps', 'Colisor de estudos', 'https://criativelucas.github.io/colisor/',
+    'Um arquivo de estudos em disquetes 3D transparentes. Escolha duas notas de áreas distantes, ligue uma à outra e veja nascer uma ideia nova.'),
   p('faith-steps', 'apps', 'Faith Steps', 'https://criativelucas.github.io/faith-steps/',
     'Hábitos cristãos com cara de jogo. Seu personagem cresce a cada passo de fé que você dá no dia.'),
   p('jornada-biblia', 'apps', 'Jornada Bíblica', 'https://jornadabiblia.lovable.app/',

@@ -1,13 +1,13 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { PROJETOS, CONTATO } from '../src/projetos.js';
 
-test('16 projetos, 7 jogos, 6 sites, 3 apps', () => {
+test('17 projetos, 7 jogos, 6 sites, 4 apps', () => {
   const n = c => PROJETOS.filter(p => p.categoria === c).length;
-  assert.equal(PROJETOS.length, 16);
-  assert.deepEqual([n('jogos'), n('sites'), n('apps')], [7, 6, 3]);
+  assert.equal(PROJETOS.length, 17);
+  assert.deepEqual([n('jogos'), n('sites'), n('apps')], [7, 6, 4]);
 });
 test('ids únicos, links https, sem link para github.com', () => {
-  assert.equal(new Set(PROJETOS.map(p => p.id)).size, 16);
+  assert.equal(new Set(PROJETOS.map(p => p.id)).size, 17);
   for (const p of PROJETOS) {
     assert.match(p.url, /^https:\/\//);
     assert.doesNotMatch(p.url, /github\.com/);
