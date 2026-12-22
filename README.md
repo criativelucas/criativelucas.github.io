@@ -21,6 +21,7 @@ Página única com fundo 3D (WebGL), lista de projetos com prévia em cada item,
 | `index.html` | Página principal |
 | `src/` | Estilos e scripts (`projetos.js`, `lista.js`, `gl.js`, `pix.js`) |
 | `public/cartas/` | Imagens dos projetos (WebP 640×480) |
+| `public/colisor/` | Colisor de estudos, página independente em `/colisor/` (notas em `dados.json`) |
 | `scripts/` | Gerador do QR Code do Pix |
 | `tests/` | Testes automatizados |
 
