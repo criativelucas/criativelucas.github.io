@@ -4,7 +4,7 @@ import { PROJETOS, CONTATO } from '../src/projetos.js';
 
 test('índice: cada projeto é um link único, em nova aba', () => {
   const h = htmlIndice();
-  assert.equal(h.match(/class="linha/g).length, 17);
+  assert.equal(h.match(/class="linha/g).length, 18);
   for (const p of PROJETOS) assert.equal(h.split(`href="${p.url}" target="_blank" rel="noopener"`).length - 1, 1, p.id);
 });
 test('índice: o primeiro projeto já vem ativo (a página funciona sem JavaScript)', () => {

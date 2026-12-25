@@ -1,6 +1,6 @@
 # Lucas Antonio · Jogos, sites e design
 
-Portfólio pessoal de Lucas Antonio (Manaus, Brasil) com 17 projetos para abrir e experimentar: jogos gratuitos, sites e apps.
+Portfólio pessoal de Lucas Antonio (Manaus, Brasil) com 18 projetos para abrir e experimentar: jogos gratuitos, sites e apps.
 
 🔗 **Site:** https://criativelucas.github.io/
 
