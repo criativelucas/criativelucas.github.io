@@ -18,6 +18,8 @@ export const PROJETOS = [
   p('terra-brasilis', 'jogos', 'Terra Brasilis', 'https://criativelucas.github.io/terra-brasilis/',
     'Estratégia em pixel art: unifique os 27 estados do Brasil ao lado de líderes históricos. Tem campanhas, partida a dois e desafio do dia.'),
 
+  p('yago-martins', 'sites', 'Yago Martins', 'https://criativelucas.github.io/yago-martins-concept/',
+    'Letras que esticam com o mouse, sete perguntas, seis quadros e 23 livros numa estante para puxar. Inspirado no canal Dois Dedos de Teologia.'),
   p('kurzgesagt', 'sites', 'Kurzgesagt', 'https://criativelucas.github.io/kurzgesagt-concept/',
     'Role a página e caia da borda do universo até o coração de um átomo, passando por planetas, pássaros e uma célula viva. Inspirado no canal de ciência Kurzgesagt.'),
   p('medrado', 'sites', 'Medrado de Mello', 'https://medrado-de-mello.vercel.app',
